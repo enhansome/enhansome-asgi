@@ -19,7 +19,7 @@
             "open_issues": 47,
             "owner": "fastapi",
             "repo": "fastapi",
-            "stars": 105061,
+            "stars": 105105,
             "topics": [
               "api",
               "async",
@@ -52,10 +52,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-28T20:36:52Z",
-            "open_issues": 250,
+            "open_issues": 254,
             "owner": "msgspec",
             "repo": "msgspec",
-            "stars": 4232,
+            "stars": 4231,
             "topics": [
               "deserialization",
               "json",
@@ -227,11 +227,11 @@
             "id": 107914493,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T05:14:19Z",
-            "open_issues": 643,
+            "last_commit": "2026-11-30T05:39:47Z",
+            "open_issues": 648,
             "owner": "simonw",
             "repo": "datasette",
-            "stars": 11700,
+            "stars": 11705,
             "topics": [
               "asgi",
               "automatic-api",
@@ -365,7 +365,7 @@
             "open_issues": 4,
             "owner": "snok",
             "repo": "asgi-correlation-id",
-            "stars": 643,
+            "stars": 644,
             "topics": [
               "celery",
               "correlation-id",
@@ -390,7 +390,7 @@
             "id": 661287015,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T05:25:20Z",
+            "last_commit": "2026-11-30T04:27:43Z",
             "open_issues": 1,
             "owner": "apitally",
             "repo": "apitally-py",
@@ -455,11 +455,11 @@
             "id": 92946971,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T13:53:35Z",
+            "last_commit": "2026-11-30T10:16:54Z",
             "open_issues": 108,
             "owner": "Kludex",
             "repo": "uvicorn",
-            "stars": 11175,
+            "stars": 11177,
             "topics": [
               "asgi",
               "asyncio",
@@ -830,7 +830,7 @@
             "open_issues": 51,
             "owner": "emmett-framework",
             "repo": "granian",
-            "stars": 5803,
+            "stars": 5804,
             "topics": [
               "asgi",
               "asyncio",
@@ -881,7 +881,7 @@
             "open_issues": 169,
             "owner": "pgjones",
             "repo": "hypercorn",
-            "stars": 1621,
+            "stars": 1622,
             "topics": [
               "asgi",
               "asyncio",
@@ -957,7 +957,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T11:47:51.884Z",
+    "last_updated": "2026-11-30T13:23:02.482Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ASGI servers, frameworks, apps, libraries, and other resources",
